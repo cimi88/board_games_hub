@@ -1,0 +1,37 @@
+.metric-card {
+  padding: 16px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #2b2b2b, #1f1f1f); /* mismo fondo oscuro que sidebar */
+  border: 1px solid #3a3a3a; /* borde sutil */
+  min-width: 220px;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  color: #f5f5f5; /* texto claro */
+}
+
+.metric-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.metric-card h4 {
+  margin: 0;
+  font-weight: 600;
+  color: #f59e0b; /* acento naranja */
+}
+
+.metric-card p {
+  margin: 8px 0 0;
+  font-size: 28px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.metric-card.danger {
+  background: #422222; /* rojo oscuro */
+  border: 1px solid #ff4d4f;
+}
+
+.metric-card.danger p {
+  color: #ff4d4f; /* rojo alerta */
+}

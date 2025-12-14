@@ -1,0 +1,49 @@
+/* contenedor del detalle */
+.carrito-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, #1c1c1c, #232323);
+  min-height: 100vh;
+  color: #f5f5f5;
+}
+
+.detalle-grid {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.detalle-media {
+  flex: 0 0 420px;
+}
+
+.detalle-img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.detalle-info {
+  flex: 1;
+  min-width: 260px;
+}
+
+.product-price {
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+@media (max-width:900px) {
+  .detalle-grid {
+    flex-direction: column;
+  }
+
+  .detalle-media {
+    width: 100%;
+  }
+}

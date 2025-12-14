@@ -1,0 +1,70 @@
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, #1c1c1c, #232323);
+  min-height: 100vh;
+  color: #f5f5f5;
+}
+
+.dashboard-title {
+  font-size: 2rem;
+  color: #f59e0b;
+  text-align: center;
+}
+
+.dashboard-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+}
+
+.metric {
+  background: #2a2a2a;
+  padding: 1.2rem;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.metric:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.metric h3 {
+  font-size: 1.8rem;
+  color: #f59e0b;
+  margin-bottom: 0.5rem;
+}
+
+.metric p {
+  font-size: 0.95rem;
+  color: #d4d4d4;
+}
+
+.btn.cerrar-sesion {
+  background-color: #2a2a2a;
+  color: #f5f5f5;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #3a3a3a;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: center;
+  transition: all 0.25s ease;
+}
+
+.btn.cerrar-sesion:hover {
+  background-color: #3a3a3a;
+  border-color: #f59e0b;
+  color: #fbbf24;
+}
+
+@media (max-width: 900px) {
+  .dashboard-metrics {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,99 @@
+/* contenedor principal del login */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+  background: linear-gradient(135deg, #1c1c1c, #232323);
+  color: #f5f5f5;
+}
+
+/* tarjeta */
+.login-card {
+  background: #2a2a2a;
+  padding: 2rem;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  width: 100%;
+  max-width: 480px;
+}
+
+/* titulo */
+.login-card h2 {
+  font-size: 2rem;
+  color: #f59e0b;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* subtitulo / descripcion */
+.login-card p {
+  color: #d4d4d4;
+  text-align: center;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* formulario */
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* inputs */
+.login-card .input {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #3a3a3a;
+  background-color: #1c1c1c;
+  color: #f5f5f5;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.login-card .input:focus {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 3px rgba(245,158,11,0.2);
+}
+
+/* botones */
+.login-card .btn--primary {
+  background-color: #f59e0b;
+  color: #1c1c1c;
+  border: none;
+  padding: 10px 14px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.login-card .btn--primary:hover {
+  background-color: #fbbf24;
+}
+
+/* ghost button */
+.login-card .btn--ghost {
+  background-color: #2a2a2a;
+  color: #f5f5f5;
+  border: 1px solid #3a3a3a;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.login-card .btn--ghost:hover {
+  background-color: #3a3a3a;
+}
+
+/* mensaje de ayuda / info */
+.login-card .info-text {
+  font-size: 0.85rem;
+  color: #d4d4d4;
+  text-align: center;
+  margin-top: 12px;
+}

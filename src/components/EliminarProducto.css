@@ -1,0 +1,97 @@
+/* contenedor principal */
+.eliminar-container {
+  max-width: 520px;
+  margin: 60px auto;
+  padding: 0 16px;
+}
+
+/* card */
+.eliminar-card {
+  background-color: #2a2a2a;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+  text-align: center;
+}
+
+/* titulo */
+.eliminar-title {
+  color: #f59e0b;
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+/* advertencia */
+.eliminar-warning {
+  color: #f87171;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.eliminar-info {
+  text-align: left;
+  background-color: #1c1c1c;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 20px;
+  color: #e5e5e5;
+}
+
+.eliminar-info p {
+  margin-bottom: 8px;
+}
+
+/* imagen */
+.eliminar-img {
+  width: 100%;
+  max-width: 240px;
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+.eliminar-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+/* boton eliminar */
+.btn-danger {
+  background-color: #dc2626;
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background-color: #ef4444;
+}
+
+/* boton cancelar */
+.btn-secondary {
+  background-color: #3a3a3a;
+  color: #f5f5f5;
+}
+
+.btn-secondary:hover {
+  background-color: #4a4a4a;
+}
+
+
+.eliminar-error {
+  color: #f87171;
+  text-align: center;
+  margin-top: 40px;
+}
