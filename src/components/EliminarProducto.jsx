@@ -1,16 +1,13 @@
 import React, { useState } from "react";
-import { useNavigate, useParams, useLocation } from "react-router-dom";
-import { useProducts } from "../context/ProductsContext";
+import { useNavigate, useLocation } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
 import { toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import "./EliminarProducto.css";
 
 export default function EliminarProducto() {
-  const { id } = useParams();
   const navigate = useNavigate();
   const location = useLocation();
-  const { productos } = useProducts();
 
   const [eliminando, setEliminando] = useState(false);
 
